@@ -1,8 +1,10 @@
 # Alex Darlington
 
-[Website](https://alexanderdarlington.dev/) · [LinkedIn](https://www.linkedin.com/in/alexander-darlington/) · [HackLancs](https://hacklancs.com/)
+[Website](https://alexanderdarlington.dev/) · [LinkedIn](https://www.linkedin.com/in/alexander-darlington/)
 
-I study Computer Science at Lancaster University and work on trading strategies at the student-run Ghosal Investment Fund. This summer, I’m joining BNY as a software engineering intern.
+**Incoming Software Engineering Intern at BNY** · **Co-lead of [HackLancs](https://hacklancs.com/)**
+
+I’m a second-year Computer Science student at Lancaster University and a quantitative developer at the student-run Ghosal Investment Fund. I’m bilingual in English and French.
 
 Right now I’m training a poker bot for no-limit Texas Hold’em. One question keeps coming up in testing: did the bot get better, or did it just get better cards?
 
@@ -19,4 +21,4 @@ At DurHack, we built a prototype that lets you approve a transaction with a comp
 
 ## Away from the keyboard
 
-I run ultras and ski in the Alps. Back at Lancaster, I’m helping organise [HackLancs](https://github.com/Darlcode101/hacklancs), our student hackathon.
+I run ultras and ski in the Alps. I’ve finished the 50 km race at the Swiss Alps 100.
