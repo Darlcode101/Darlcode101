@@ -2,6 +2,6 @@
 
 **Incoming Software Engineering Intern at BNY** · **Co-lead of [HackLancs](https://hacklancs.com/)**
 
-I study Computer Science at Lancaster University and work as a quantitative developer at Ghosal Investment Fund. I’m bilingual in English and French.
+Second year Computer Science at Lancaster University, Teaching assistant, quantitative developer at Ghosal Investment Fund.
 
 [Website](https://alexanderdarlington.dev/) · [LinkedIn](https://www.linkedin.com/in/alexander-darlington/)
