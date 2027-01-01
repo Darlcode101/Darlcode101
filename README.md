@@ -15,7 +15,7 @@ How accurately can you predict a runner’s next 5K using their race history? My
 A live research assistant for football commentators. It follows match events, suggests talking points and checks stats as the commentator speaks.
 
 **[YuDuino](https://github.com/Darlcode101/Durhack-)**  
-At DurHack, we built a prototype that lets you approve a transaction with a computer mouse. We fitted an Arduino UNO Q and a YubiKey inside it and took **second place in the RS / Arduino track**.
+At DurHack, we built a prototype that lets you approve a transaction with a computer mouse. We put an Arduino UNO Q inside the mouse and a YubiKey in a separate dock. The project took **second place in the RS / Arduino track**.
 
 ## Away from the keyboard
 
